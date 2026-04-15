@@ -1,7 +1,12 @@
 import PriorArtSearchScreen from './PriorArtSearchScreen'
+import PasswordGate from './PasswordGate'
 
 function App() {
-  return <PriorArtSearchScreen />
+  return (
+    <PasswordGate>
+      <PriorArtSearchScreen />
+    </PasswordGate>
+  )
 }
 
 export default App
